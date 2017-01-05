@@ -4,9 +4,9 @@ This is a reminder to me of what I need to do when making a new release.
 * Run build script
 * Commit all code to GitHub (with Desktop this is "Commit to master" and then "Sync")
 * Update screenshots for AMO and GDS
-** Use "Take Screenshot" from Virtual Box to get PNG files
-** Crop PNG files to 1024x540
-** Export to JPEG at 80% compression and 60% size so width is 614 pixels
+  * Use "Take Screenshot" from Virtual Box to get PNG files
+  * Crop PNG files to 1024x540
+  * Export to JPEG at 80% compression and 60% size so width is 614 pixels
 * Make a release in GitHub and upload the updated xpi file
 * Go to AMO and upload new release there
 * Tweet the update!
