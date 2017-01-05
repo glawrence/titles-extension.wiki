@@ -9,4 +9,5 @@ This is a reminder to me of what I need to do when making a new release.
   * Export to JPEG at 80% compression and 60% size so width is 614 pixels
 * Make a release in GitHub and upload the updated xpi file
 * Go to AMO and upload new release there
+* Update the screenshots on AMO and GDS
 * Tweet the update!
