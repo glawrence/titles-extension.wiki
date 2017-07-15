@@ -9,6 +9,12 @@ This is a reminder to me of what I need to do when making a new release.
   * Export to JPEG at 80% compression and 60% size so width is 614 pixels
   * NB: currently using JPEG at 100% compression and Original Size, files are bigger but look better, still not ideal
 * Make a release in GitHub and upload the updated xpi file
+  * Set the "Tag Version" to be the actual version number, like 2.0.0
+  * The "Title" should be like this: Titles Extension - 2.0.0
+  * Write a suitable desription
+  * Add the .zip file containing the updated extension
+  * Add the standard link to AMO in the description
+  * Publish the release
 * Go to AMO and upload new release there
 * Update the screenshots on AMO and GDS
 * Tweet the update!
