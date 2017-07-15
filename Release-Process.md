@@ -16,5 +16,6 @@ This is a reminder to me of what I need to do when making a new release.
   * Add the standard link to AMO in the description
   * Publish the release
 * Go to AMO and upload new release there
+  * Do not check Android compatibility
 * Update the screenshots on AMO and GDS
 * Tweet the update!
