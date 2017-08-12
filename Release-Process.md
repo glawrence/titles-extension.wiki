@@ -8,7 +8,7 @@ This is a reminder to me of what I need to do when making a new release.
   * Crop PNG files to 1024x540
   * Export to JPEG at 80% compression and 60% size so width is 614 pixels
   * NB: currently using JPEG at 100% compression and Original Size, files are bigger but look better, still not ideal
-* Make a release in GitHub and upload the updated xpi file
+* Make a release in GitHub and upload the updated zip file
   * Set the "Tag Version" to be the actual version number, like 2.0.0
   * The "Title" should be like this: Titles Extension - 2.0.0
   * Write a suitable desription
