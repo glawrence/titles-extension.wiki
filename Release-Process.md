@@ -1,4 +1,4 @@
-The instructions have moved to [BUILDING.md](https://github.com/glawrence/titles-extension/blob/master/BUILDING.md) but they need merging with this as I am not refreshing screenshots.
+The instructions have moved to [BUILDING.md](https://github.com/glawrence/titles-extension/blob/main/BUILDING.md) but they need merging with this as I am not refreshing screenshots.
 
 This is a reminder to me of what I need to do when making a new release.
 
